@@ -31,3 +31,6 @@
 [submodule "docs_en"]
 	path = docs_en
 	url = https://github.com/TarsCloud/TarsDocs_en
+[submodule "rust"]
+	path = rust
+	url = https://github.com/TarsCloud/TarsRust
